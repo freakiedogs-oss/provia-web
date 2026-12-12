@@ -1,2 +1,2 @@
-:HL["/provia-web/_next/static/chunks/3btxuhg8y2ebn.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"registro","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"T-NH5ioS2Q7m7Oc3jwfBr"}
+:HL["/provia-web/_next/static/chunks/01zv1jih734lc.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"registro","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"z_WgTkBeIxY39GsOZKxzA"}
